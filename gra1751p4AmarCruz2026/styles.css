@@ -363,6 +363,7 @@ div ul {
     position: absolute;
     top: 284px;
     left: 190px;
+    background-color: #764b2b;
 }
 
 #vinyl {
@@ -445,4 +446,20 @@ h4 {
     left: 0px;
     text-align: center;
     font-size: 30px;
+}
+.emailbox  {
+    background-color: rgb(201, 176, 148);
+    width: 372px;
+    height: 31px;
+    margin-top: 226px;
+    margin-bottom: 0;
+    margin-left: 67px;
+    font-family: "Monotype Corvisa";
+    color: rgba(0,0,0,1.00);
+    font-weight: normal;
+    font-size: 28px;
+}
+.signupbox:hover {
+    background-color: #c9b094;
+    color: rgba(0,0,0,1.00);
 }
